@@ -1,0 +1,19 @@
+{
+  "name": "chat-app-v2",
+  "version": "1.0.0",
+  "description": "terminal private chat room",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "server": "nodemon server.js",
+    "client": "nodemon client.js"
+  },
+  "dependencies": {
+    "uuid": "^14.0.1",
+    "ws": "^8.21.0"
+  }
+}
